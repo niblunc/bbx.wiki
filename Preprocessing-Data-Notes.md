@@ -1,7 +1,6 @@
 ### Available Data:
 * BIDS format:
-    - session 1: 142 subjects
-    - session 2: 80 subjects
+    - session 1: 143 subjects
 
 
 ### Errors
@@ -21,6 +20,10 @@ Volume Errors:
 - sub-048:  
   - File:sub-048_ses-1_task-training_run-1_bold.nii.gz  		Volume:28  
   *replacement unavailable, file removed, remaining files renamed, subject has 3 runs now*  
+
+- sub-076:  
+ - File:sub-076_ses-1_task-training_run-4_bold.nii.gz 	                Volume:109
+  * replacement file unavailable, subject has 3 runs*
 
 - sub-077:
   - File:sub-077_ses-1_task-training_run-1_bold.nii.gz  		Volume:9    
