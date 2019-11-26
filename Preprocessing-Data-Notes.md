@@ -22,7 +22,7 @@ Volume Errors:
   *replacement unavailable, file removed, remaining files renamed, subject has 3 runs now*  
 
 - sub-076:  
-  - File:sub-076_ses-1_task-training_run-4_bold.nii.gz 	                Volume:109
+  - File:sub-076_ses-1_task-training_run-4_bold.nii.gz 	                Volume:109  
   *replacement file unavailable, subject has 3 runs*
 
 - sub-077:
