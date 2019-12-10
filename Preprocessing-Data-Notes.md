@@ -2,7 +2,13 @@
 * BIDS format:
     - session 1: 141 subjects
 
-### Note:
+### Note:  
+
+Subjects with 3 runs: \t sub-048, sub-073, sub-076, sub-146, sub-147  
+<br>
+Subjects with 2 runs: \t sub-060
+
+
 
 Dropped IDS:  
 sub-052, sub-070, sub-094, sub-128, sub-155  
