@@ -3,6 +3,12 @@
     - session 1: 141 subjects
 
 ### Note:
+
+Dropped IDS:  
+sub-052, sub-070, sub-094, sub-128, sub-155  
+<br>
+<br>
+Details:
 * sub-094 and sub-128 each had unqiue identifiers for heuristic file and have no functional runs with correct volumes, subjects dropped   
 * sub-155, dropped before scans
 
