@@ -7,7 +7,7 @@ Subjects with 3 runs: sub-048, sub-070, sub-073, sub-076, sub-146, sub-147
 <br>
 Subjects with 2 runs: sub-060  
 <br>
-Dropped IDS: sub-052, sub-070, sub-094, sub-128, sub-155  
+Dropped IDS: sub-048, sub-052, sub-094, sub-128, sub-155  
 <br>
 <br>
 Details:
