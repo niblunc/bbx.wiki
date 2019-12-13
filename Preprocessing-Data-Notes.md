@@ -1,6 +1,5 @@
 ### Available Data:
-* BIDS format:
-    - session 1: 141 subjects
+    - session 1:  subjects
 
 ### Note:  
 
