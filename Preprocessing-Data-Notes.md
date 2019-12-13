@@ -9,12 +9,12 @@ Subjects with 2 runs: sub-060
 <br>
 Dropped IDS: sub-048, sub-052, sub-094, sub-128, sub-155  
 <br>
-Check these IDS:
+Check these IDS:  
 sub-077 (bottom cut)  
 sub-[150-157] (top cut)  
 
 <br>
-Details:
+Details:  
 * sub-094 and sub-128 each had unqiue identifiers for heuristic file and have no functional runs with correct volumes, subjects dropped   
 * sub-155, dropped before scans
 
