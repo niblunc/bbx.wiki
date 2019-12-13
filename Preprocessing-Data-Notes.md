@@ -14,8 +14,8 @@ sub-077 (bottom cut)
 sub-[150-157] (top cut)  
 
 <br>
-Details:  
-* sub-094 and sub-128 each had unqiue identifiers for heuristic file and have no functional runs with correct volumes, subjects dropped   
+Details:    
+* sub-094 and sub-128 each had unqiue identifiers for heuristic file and have no functional runs with correct volumes, subjects dropped     
 * sub-155, dropped before scans
 
 ### Errors
