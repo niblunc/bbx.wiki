@@ -10,7 +10,7 @@ Subjects with 2 runs: sub-060
 Dropped IDS: sub-048, sub-052, sub-094, sub-128, sub-155  
 <br>
 Check these IDS:
-sub-077 (bottom cut)
+sub-077 (bottom cut)  
 sub-[150-157] (top cut)  
 
 <br>
