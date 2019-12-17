@@ -1,7 +1,7 @@
 # Preprocessing pipeline outline with references
 
 ## BIDS:
-    1. Heuristic file setup : (.py)[]
+  1. Heuristic file setup : (.py)[]
     2. Run BIDS conversion 
         * batch file (.job)[]
     3. SDC `.json` modification (.py)[]   
@@ -10,9 +10,9 @@
         * volume check ()[]  
         * file count report ()[] 
 
-## fMRIPREP:  
-    1. Setup parameters  
-    2. Run batch file (.job)[https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep.sh]
+## fMRIPREP:    
+1. Setup parameters  
+2. Run batch file (.job)[https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep.sh]
 
     3. QC  
         * html report generator & visual inspection    
