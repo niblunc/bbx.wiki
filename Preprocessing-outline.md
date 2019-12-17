@@ -12,7 +12,8 @@
 
 ## fMRIPREP:  
     1. Setup parameters  
-    2. Run batch file (.job)[]
+    2. Run batch file (.job)[https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep.sh]
+
     3. QC  
         * html report generator & visual inspection    
         * file count report  
@@ -43,4 +44,3 @@
     1. Generate `design3.fsf` template (.fsf)[] 
     2. Run design3 fsf generator script, by copes (.py)[] 
     3. Run batch file (.job)[]
-
