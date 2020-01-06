@@ -1,14 +1,12 @@
 # Preprocessing pipeline outline with references
 
 ## BIDS:
-  1. Heuristic file setup : (.py)[]
-    2. Run BIDS conversion 
-        * batch file (.job)[]
+    1. Heuristic file  (.py)[https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bbx_heuristic.py]
+    2. Run BIDS conversion (.job)[https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids.job]
     3. SDC `.json` modification (.py)[]   
     4. QC 
         * bids validator ()[]  
-        * volume check ()[]  
-        * file count report ()[] 
+        * volume and file count report (.ipynb)[https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids_notebook.ipynb]  
 
 ## fMRIPREP:    
 1. Setup parameters  
