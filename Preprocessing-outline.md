@@ -1,7 +1,7 @@
 # Preprocessing pipeline outline with references
 
 Scan Report: [.tsv](https://docs.google.com/spreadsheets/d/1Gs4Z-Gg46MelI9obc5gUV6I1RLePKF3l4kgGzqU0ilo/edit#gid=574273120)  
-Scan Notes:  [.ipynb]()  
+Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/scan_notes.ipynb)  
 ## BIDS:
   1. Heuristic file  [.py](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bbx_heuristic.py)
   2. Run BIDS conversion [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids.job)
