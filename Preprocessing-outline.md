@@ -1,21 +1,24 @@
 # Preprocessing pipeline outline with references
 
+Scan Report: [.tsv](https://docs.google.com/spreadsheets/d/1Gs4Z-Gg46MelI9obc5gUV6I1RLePKF3l4kgGzqU0ilo/edit#gid=574273120)  
+Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/scan_notes.ipynb)  
 ## BIDS:
   1. Heuristic file  [.py](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bbx_heuristic.py)
   2. Run BIDS conversion [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids.job)
   3. SDC `.json` modification (.py)[]   
   4. QC 
       * bids validator ()[]  
-      * volume and file count report [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids_notebook.ipynb) 
+      * Report [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids_notebook.ipynb) 
 
 ## fMRIPREP:    
-1. Setup parameters  
-2. Run batch file (.job)[https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep.sh]
+  1. Setup parameters  
+  2. Run batch file (.job)[https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep.sh]
+  3. QC  
+      * [Confound Plots](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/Confound_Plots.ipynb)   
+      * [FD report notes](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fd_check.txt). 
+      * [Report](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep_notebook.ipynb). 
 
-    3. QC  
-        * html report generator & visual inspection    
-        * file count report  
-    4. Pull and write motion parameter files, `_moco[0-6].tsv`
+  4. Pull and write motion parameter files, `_moco[0-6].tsv`
     5. Pull and write confound spike regressor files, `_confound.txt`   
 
 ## Write onsets
