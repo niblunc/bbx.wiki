@@ -5,9 +5,9 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 ## BIDS:
   1. Heuristic file  [.py](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bbx_heuristic.py)
   2. Run BIDS conversion [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids.job)
-  3. Modification for SDC (.ipynb)[]   
+  3. Modification for SDC [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/sdc_setup.ipynb)   
   4. QC 
-      * bids validator ()[]  
+      * bids validator  
       * Report [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids_notebook.ipynb) 
 
 ## fMRIPREP:    
