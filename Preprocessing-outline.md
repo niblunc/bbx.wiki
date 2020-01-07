@@ -21,9 +21,9 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 
   4. Pull and write motion parameter files, `_moco[0-6].tsv` [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/preprocessing.ipynb)
 
-## Write onsets
+## Setup onsets
 
-## Skull strip functionals
+## Skull strip functionals [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/preprocessing.ipynb)
 
 ## Feat1  
 1. Generate `design1.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/design.fsf) 
