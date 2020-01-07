@@ -19,8 +19,7 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
       * [FD notes](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fd_check.txt) 
       * [Report](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep_notebook.ipynb) 
 
-  4. Pull and write motion parameter files, `_moco[0-6].tsv` []()  
-  5. Pull and write confound regressor files, `_confound.txt` []()     
+  4. Pull and write motion parameter files, `_moco[0-6].tsv` [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/preprocessing.ipynb)
 
 ## Write onsets
 
