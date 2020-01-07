@@ -2,7 +2,8 @@
 
 Scan Report: [.tsv](https://docs.google.com/spreadsheets/d/1Gs4Z-Gg46MelI9obc5gUV6I1RLePKF3l4kgGzqU0ilo/edit#gid=574273120)  
 Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/scan_notes.ipynb)  
-## BIDS:
+## BIDS:  
+Renci path: `/projects/niblab/bids_projects/Experiments/bbx/bids`
   1. Heuristic file  [.py](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bbx_heuristic.py)
   2. Run BIDS conversion [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids.job)
   3. Modification for SDC [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/sdc_setup.ipynb)   
