@@ -35,9 +35,9 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 
 
 ## Feat2
-    1. Generate `design2.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/design.fsf)
-    2. Run design2 fsf generator script, by subject [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/feat2.ipynb)
-    3. Run batch file (.job)[]
+1. Generate `design2.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/design.fsf)  
+2. Run design2 fsf generator script, by subject [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/feat2.ipynb)  
+3. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/feat2.job)
 
 
 ## Feat3
