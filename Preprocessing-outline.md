@@ -14,7 +14,7 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
   1. Setup parameters  
   2. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep.sh)
   3. QC  
-      * [FD check](https://github.com/niblunc/bbx/blob/master/preprocessing/preprocessing.ipynb)
+      * [Run fsl motion outliers](https://github.com/niblunc/bbx/blob/master/preprocessing/preprocessing.ipynb)
       * [Confound Plots](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/Confound_Plots.ipynb)   
       * [FD notes](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fd_check.txt) 
       * [Report](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep_notebook.ipynb) 
