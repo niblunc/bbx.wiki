@@ -41,6 +41,6 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 
 
 ## Feat3
-    1. Generate `design3.fsf` template (.fsf)[] 
-    2. Run design3 fsf generator script, by copes (.py)[] 
-    3. Run batch file (.job)[]
+1. Generate `design3.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/design3_129.fsf)
+2. Run design3 fsf generator script, by copes [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/feat3.ipynb)
+3. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/feat3.job)
