@@ -11,6 +11,8 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
       * Report [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/bids/bids_notebook.ipynb) 
 
 ## FMRIPREP    
+Renci path: `/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/fmriprep`  
+
   1. Setup parameters  
   2. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/fmriprep/fmriprep.sh)
   3. QC  
