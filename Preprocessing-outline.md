@@ -26,13 +26,13 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 ## Skull strip functionals
 
 ## Feat1  
-    1. Generate `design1.fsf` template (.fsf)[] 
-    2. Run design1 fsf generator script, by run (.py)[] 
-    3. Run batch file (.job)[]
+    1. Generate `design1.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/design.fsf) 
+    2. Run design1 fsf generator script, by run [.ipynb]()https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/skipping_registration.ipynb 
+    3. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/feat1.job)
     3. QC   
         * 
 
-## Skipping registration modification (.py)[]  
+## Skipping registration modification [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/skipping_registration.ipynb)  
 
 
 ## Feat2
