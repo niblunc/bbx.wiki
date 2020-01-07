@@ -31,7 +31,7 @@ Preprocessed subject directories used for higher analysis held here:
 `/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives`    
 
 ## Feat1  
-Feat1 renci path( by subject, per run):  
+Renci path( by subject, per run):  
 `/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/sub-001/ses-1/func/Analysis/feat1/training_run-1_fsl.feat`  
 
 1. Generate `design1.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/design.fsf) 
@@ -43,7 +43,7 @@ Feat1 renci path( by subject, per run):
 
 
 ## Feat2  
-Feat2 renci path (by subject):  
+Renci path (by subject):  
 `/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/sub-001/ses-1/func/Analysis/feat2/sub-001_fsl.gfeat`  
 
 1. Generate `design2.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/design.fsf)  
@@ -52,7 +52,7 @@ Feat2 renci path (by subject):
 
 
 ## Feat3  
-Feat3 renci path: `/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/analysis/feat3/ses-1`    
+Renci path: `/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/analysis/feat3/ses-1`    
 
 1. Generate `design3.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/design3_129.fsf)
 2. Run design3 fsf generator script, by copes [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/feat3.ipynb)
