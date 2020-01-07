@@ -25,7 +25,13 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 
 ## Skull strip functionals [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/preprocessing.ipynb)
 
+Preprocessed subject directories used for higher analysis held here:  
+`/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives`    
+
 ## Feat1  
+Feat1 renci path( by subject, per run):  
+`/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/sub-001/ses-1/func/Analysis/feat1/training_run-1_fsl.feat`  
+
 1. Generate `design1.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/design.fsf) 
 2. Run design1 fsf generator script, by run [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/skipping_registration.ipynb)   
 3. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/feat1.job)
