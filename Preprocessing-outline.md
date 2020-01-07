@@ -40,7 +40,9 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 3. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/feat2.job)
 
 
-## Feat3
+## Feat3  
+Feat3 renci path: `/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/analysis/feat3/ses-1`    
+
 1. Generate `design3.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/design3_129.fsf)
 2. Run design3 fsf generator script, by copes [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/feat3.ipynb)
 3. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/feat3/feat3.job)
