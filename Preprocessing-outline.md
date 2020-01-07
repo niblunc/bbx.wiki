@@ -34,7 +34,10 @@ Scan Notes:  [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/s
 ## Skipping registration modification [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat1/skipping_registration.ipynb)  
 
 
-## Feat2
+## Feat2  
+Feat2 renci path (by subject):  
+`/projects/niblab/bids_projects/Experiments/bbx/bids/derivatives/sub-001/ses-1/func/Analysis/feat2/sub-001_fsl.gfeat`  
+
 1. Generate `design2.fsf` template [.fsf](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/design.fsf)  
 2. Run design2 fsf generator script, by subject [.ipynb](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/feat2.ipynb)  
 3. Run batch file [.job](https://github.com/niblunc/bbx/blob/master/preprocessing/feat2/feat2.job)
